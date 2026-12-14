@@ -1,4 +1,4 @@
-# 00 Progress — AGENT-NAME
+# 00 Progress — agent name
 
 Read this file first, every session. Update it after every step. This file owns the gate decisions and blockers; for everything else it points to the owning file by ID.
 

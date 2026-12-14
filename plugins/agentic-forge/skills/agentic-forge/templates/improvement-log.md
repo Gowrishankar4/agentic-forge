@@ -1,4 +1,4 @@
-# 08 Improvement log — AGENT-NAME
+# 08 Improvement log — agent name
 
 - **Budget:** (rounds, time, cost)
 - **End rule:** (for example: two rounds in a row raise the lowest-scoring case type by less than one percentage point)

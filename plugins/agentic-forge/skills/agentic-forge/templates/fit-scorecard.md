@@ -1,4 +1,4 @@
-# 01 Fit scorecard — AGENT-NAME
+# 01 Fit scorecard — agent name
 
 Scores marked "(inferred)" were not asked directly; "?" means unknown (scores 0, listed as a gap); "not scored" means the quick check ended early. Quick checks are advisory; the route is decided at G1 (see 00 Progress).
 

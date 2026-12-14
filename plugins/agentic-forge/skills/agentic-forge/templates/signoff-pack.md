@@ -1,6 +1,6 @@
-# 11 Sign-off pack — AGENT-NAME
+# 11 Sign-off pack — agent name
 
-A summary for the G5 decision. Every value is quoted with its ID and source; the owning files stay the truth.
+A summary for the G5 decision. Every value is quoted with its ID and where it came from; the owning files stay the truth.
 
 ## Criteria against evidence
 

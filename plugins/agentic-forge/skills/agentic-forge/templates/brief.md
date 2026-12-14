@@ -1,4 +1,4 @@
-# 00 Brief — AGENT-NAME
+# 00 Brief — agent name
 
 - **Working name:**
 - **The idea in one sentence:**

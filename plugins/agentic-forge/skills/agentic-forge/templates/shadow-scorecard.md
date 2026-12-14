@@ -1,4 +1,4 @@
-# 10 Shadow scorecard — AGENT-NAME
+# 10 Shadow scorecard — agent name
 
 The agent runs on live cases; its outputs are not acted on.
 

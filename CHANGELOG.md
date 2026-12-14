@@ -1,5 +1,10 @@
 # Changelog
 
+## 1.0.3 — 2026-12-14
+
+- Directory check: no "git", "source" or capitals placeholders (AGENT-NAME) left in the plugin text; folders are described in plain words. No change in behaviour.
+- Safety checker covers these patterns.
+
 ## 1.0.2 — 2026-12-14
 
 - Directory check: "eval" and "history" are shell command names, so the plugin text now says tests, test runs (ID prefix TR) and record of changes; the testing guide is `references/testing.md`. No change in behaviour.

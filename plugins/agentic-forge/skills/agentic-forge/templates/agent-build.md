@@ -1,4 +1,4 @@
-# 06 Agent build — AGENT-NAME
+# 06 Agent build — agent name
 
 The agent itself: what it is made of and how it changed. Every change raises the version.
 
@@ -7,7 +7,7 @@ The agent itself: what it is made of and how it changed. Every change raises the
 - **Instructions live in:**
 - **Skills:**
 - **Tools and connectors:** (see 04 Platform)
-- **Knowledge sources:**
+- **Knowledge it uses:**
 
 ## Record of changes
 

@@ -1,4 +1,4 @@
-# 05 Acceptance criteria — AGENT-NAME
+# 05 Acceptance criteria — agent name
 
 **Status:** draft · LOCKED — **Version:** 1 — **Locked at G2** (see 00 Progress)
 

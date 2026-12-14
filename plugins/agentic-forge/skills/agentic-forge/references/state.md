@@ -1,6 +1,6 @@
 # The agent folder — shared state
 
-One folder per agent holds everything. Any person or agent session continues from it. Default location: `forge/AGENT-NAME/` in the project (ask the user; a shared drive or another repository is fine).
+One folder per agent holds everything. Any person or agent session continues from it. Default location: in the project, a folder named "forge" with one subfolder per agent, named after the agent (ask the user; a shared drive or another repository is fine).
 
 ## Creating the files
 
@@ -45,13 +45,13 @@ Improvement rounds are written "Round 3", never with a prefix, so they cannot be
 
 ## One fact, one owner
 
-Each fact lives in the file that owns it. Other files refer to it by its ID. Two files are **summaries**: the Progress file and the Sign-off pack. They may repeat a value only next to its ID and source (for example "AC2 target 92 percent, result 94 percent in TR-14"). If a summary and the owner disagree, the owner is right and the summary is corrected.
+Each fact lives in the file that owns it. Other files refer to it by its ID. Two files are **summaries**: the Progress file and the Sign-off pack. They may repeat a value only next to its ID and where it came from (for example "AC2 target 92 percent, result 94 percent in TR-14"). If a summary and the owner disagree, the owner is right and the summary is corrected.
 
 After any change: update the owner, then every file that refers to that ID, then the Progress file (step, next action, gate status). If a change affects a passed gate, follow `references/gates.md`.
 
-## Progress and git
+## Progress and commits
 
-Every step row in the Progress file has: status, evidence (file, TR ID, version), and the git commit or branch when the work is in a repository. When work was done but not committed, record what changed and which runs were made, and say it is not committed yet.
+Every step row in the Progress file has: status, evidence (file, TR ID, version), and the commit or branch when the work is in a repository. When work was done but not committed, record what changed and which runs were made, and say it is not committed yet.
 
 ## Before ending a session
 

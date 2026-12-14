@@ -1,8 +1,8 @@
-# 04 Platform — AGENT-NAME
+# 04 Platform — agent name
 
 ## Connectors
 
-| Source system | Connector | Tools it offers | Exists already or new |
+| System | Connector | Tools it offers | Exists already or new |
 |---|---|---|---|
 
 ## Runtime

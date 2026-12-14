@@ -1,4 +1,4 @@
-# 03 Architecture — AGENT-NAME
+# 03 Architecture — agent name
 
 ## Current process
 (Step by step, same detail as the target.)

@@ -1,4 +1,4 @@
-# 02 Requirement document — AGENT-NAME
+# 02 Requirement document — agent name
 
 Started on day one; filled as discovery goes on.
 
@@ -8,7 +8,7 @@ Started on day one; filled as discovery goes on.
 
 ## Baseline
 
-| Metric | Today | Source |
+| Metric | Today | Where the number came from |
 |---|---|---|
 | Volume (cases per week) | | |
 | Cycle time | | |
@@ -21,7 +21,7 @@ Started on day one; filled as discovery goes on.
 
 ## Requirements
 
-| ID | Requirement | Source (expert, document) |
+| ID | Requirement | From (expert, document) |
 |---|---|---|
 | R1 | | |
 

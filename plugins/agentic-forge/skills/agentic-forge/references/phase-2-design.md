@@ -25,7 +25,7 @@ Fill `templates/architecture.md`.
 
 Fill `templates/platform.md`.
 
-- **Connectors:** usually one per source system, with tools shaped around the tasks the agent performs.
+- **Connectors:** usually one per system the agent uses, with tools shaped around the tasks the agent performs.
 - **Runtime:** an isolated, sandboxed place where the agent runs, with logs and limits.
 - **Hosting:** managed by the model provider, by a third party, or self-hosted — decided by data rules and the team's capacity to operate it.
 - **Shared, not per agent:** one platform per company or business unit, reused by every agent. Note what already exists and what this agent adds.

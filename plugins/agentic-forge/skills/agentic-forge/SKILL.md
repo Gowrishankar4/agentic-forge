@@ -36,7 +36,7 @@ Every question is multiple choice, answered by clicking: 2–4 options plus "Oth
 
 ## Start or resume
 
-1. Look for an agent folder (default location: `forge/AGENT-NAME/` in the project). If one exists, read its Progress file first and resume. Never start over silently.
+1. Look for an agent folder (default location: in the project, a folder named "forge" with one subfolder per agent, named after the agent). If one exists, read its Progress file first and resume. Never start over silently.
 2. New agent: ask, one clickable question at a time: working name, the idea in one sentence, who asked for it, the business owner (one named person, the DRI), the experts and the time they can give, the approver for each gate (one person can hold several), the size (by risk, see principle 6), for Full the risk or compliance contact, and where the folder lives.
 3. Create the folder with only the Progress file and the Brief (`references/state.md`); every other file is created when its step starts. Record the answers in the Brief and ask the business owner to approve it, shown in five lines.
 4. Coming from a quick check: carry the scorecard over as the Step 01 draft (mark scores the user was not asked about as inferred), ask the questions above, then confirm the open checks and put the route to the G1 approver. The quick-check verdict is advisory; G1 is the decision.
@@ -60,7 +60,7 @@ Gates, approvals and the change rule: `references/gates.md`.
 ## After every step
 
 1. Write the result in its owning file (`references/state.md` lists which file owns which fact). Changes to the agent itself (instructions, tools, skills, knowledge, model version) go in the Agent build file with a new agent version.
-2. Update the Progress file: step status, evidence, next action, blockers, and the git commit if there is one.
+2. Update the Progress file: step status, evidence, next action, blockers, and the the commit if there is one.
 3. Tell the user in four lines or fewer: what was done, the evidence, what is next. Ask one clickable question when a decision is needed.
 
 ## Working with Agentic Prompt and Agentic Playbook

@@ -1,4 +1,4 @@
-# 09 Production checklist — AGENT-NAME
+# 09 Production checklist — agent name
 
 | Item | Done | Who | Date |
 |---|---|---|---|

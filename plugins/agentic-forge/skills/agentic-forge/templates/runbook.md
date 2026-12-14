@@ -1,4 +1,4 @@
-# 13 Runbook — AGENT-NAME
+# 13 Runbook — agent name
 
 - **Technical lead:** (named before G5)
 - **Expert lead:**

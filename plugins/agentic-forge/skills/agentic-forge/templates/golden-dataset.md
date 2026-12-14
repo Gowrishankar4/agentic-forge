@@ -1,4 +1,4 @@
-# 07 Golden dataset — AGENT-NAME
+# 07 Golden dataset — agent name
 
 **Dataset version:** 1 — **Sensitive-data handling agreed with:**
 
