@@ -6,12 +6,12 @@
 
 ## Rounds (improvement set)
 
-| Round | TR ID | Agent version | Weighted pass rate by case type | Critical errors | Top failure types | Change made | Regressions | Date |
+| Round | test number | Agent version | Weighted pass rate by case type | Critical errors | Main failure types | Change made | Regressions | Date |
 |---|---|---|---|---|---|---|---|---|
 
 Reruns forced by a criteria change or new shadow cases: log them here with a note; they do not count against the budget.
 
 ## Held-out runs (a held-out set allows at most three failed gate attempts, then it is refreshed)
 
-| TR ID | Purpose (G3 · before G4 · big change) | Agent version | Result by case type (with case counts) | Critical errors | Open regressions | Date |
+| test number | Purpose (G3 · before G4 · big change) | Agent version | Result by case type (with case counts) | Critical errors | Open regressions | Date |
 |---|---|---|---|---|---|---|

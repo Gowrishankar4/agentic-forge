@@ -4,7 +4,7 @@ A summary for the G5 decision. Every value is quoted with its ID and where it ca
 
 ## Criteria against evidence
 
-| ID (AC, critical E, HC, AR, BM) | Target | Tests (TR ID) | Shadow | Pass |
+| ID (AC, critical E, HC, AR, BM) | Target | Tests (test number) | Shadow | Pass |
 |---|---|---|---|---|
 
 ## Changes since lock

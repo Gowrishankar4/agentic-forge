@@ -11,6 +11,6 @@ The agent itself: what it is made of and how it changed. Every change raises the
 
 ## Record of changes
 
-| Agent version | Date | What changed | Why (round, case or Q ID) | Test run (TR ID) |
+| Agent version | Date | What changed | Why (round, case or Q ID) | Test run (test number) |
 |---|---|---|---|---|
 | 0.1 | | First prototype | | |

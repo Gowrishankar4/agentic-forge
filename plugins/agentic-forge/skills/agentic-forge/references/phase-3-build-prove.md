@@ -19,7 +19,7 @@ Improve the agent until it meets the criteria. Each round, in order:
 3. Group the failures by type; fix the most common type first.
 4. Change one thing: instructions, a tool, a skill or knowledge.
 5. Rerun the improvement set to catch regressions.
-6. Log the round in the improvement log (`templates/improvement-log.md`): TR ID, agent version, score per case type, critical errors, top failure types, the change, regressions.
+6. Log the round in the improvement log (`templates/improvement-log.md`): test number, agent version, score per case type, critical errors, main failure types, the change, regressions.
 
 Sometimes the expected answer was wrong. Fix it only with an expert's agreement, record why, and raise the dataset version.
 
@@ -27,7 +27,7 @@ Sometimes the expected answer was wrong. Fix it only with an expert's agreement,
 
 ## Gate G3 — tests pass
 
-Run the held-out set once, on the agent version you intend to ship. G3 passes when every accuracy target is met (with the case count shown per type), there are no critical errors, and the regression list is empty. Record the TR ID in the improvement log and the decision in the Progress gate table. If G3 is not passed, follow the retry rule in `references/testing.md`.
+Run the held-out set once, on the agent version you intend to ship. G3 passes when every accuracy target is met (with the case count shown per type), there are no critical errors, and the regression list is empty. Record the test number in the improvement log and the decision in the Progress gate table. If G3 is not passed, follow the retry rule in `references/testing.md`.
 
 ## Step 09 — Set up production
 

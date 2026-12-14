@@ -10,7 +10,7 @@ G5 needs a rollback trigger, a trained team and named owners, and those come fro
 
 Fill `templates/signoff-pack.md`:
 
-1. **Criteria against evidence.** One row per AC, critical E, HC, AR and BM ID: target, result in tests (TR ID), result in shadow mode, pass or fail. This file is a summary: quote each value with its ID and where it came from; the owning files stay the truth.
+1. **Criteria against evidence.** One row per AC, critical E, HC, AR and BM ID: target, result in tests (test number), result in shadow mode, pass or fail. This file is a summary: quote each value with its ID and where it came from; the owning files stay the truth.
 2. **Changes since lock.** Every approved change to the criteria, with approver, date and reason.
 3. **Open risks.** Known failure types, their weight, and the control that catches them.
 4. **Operations ready.** All must be yes:

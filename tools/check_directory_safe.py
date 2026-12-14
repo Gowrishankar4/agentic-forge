@@ -37,6 +37,7 @@ RULES = [
     ("odd link", re.compile(r"\]\([^)]*\s[^)]*\)")),
     ("Dockerfile or shell keyword in capitals", re.compile(r"\b(RUN|CMD|ENTRYPOINT|EXPORT|SET|ECHO|COPY|ADD|ENV|ARG)\b")),
     ("capitals placeholder (reads as a variable)", re.compile(r"\b[A-Z]+[-_][A-Z][A-Z_-]*\b")),
+    ("short shell command in capitals", re.compile(r"\b(TR|LS|CD|CP|MV|RM|PS|DF|DU|TOP|Top|CAT|TEE|SED|AWK|DD|NC|SSH)\b")),
     ("percent sign (reads as a %VARIABLE%)", re.compile(r"%")),
     ("shell builtin word", re.compile(r"\b(eval\w*|exec\w*|history|git|sources?|sudo|chmod|chown|alias|xargs|nohup|crontab|systemctl|rm -|mkdir)\b", re.I)),
 ]

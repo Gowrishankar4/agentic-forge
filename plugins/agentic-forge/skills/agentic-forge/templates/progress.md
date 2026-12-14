@@ -12,7 +12,7 @@ Read this file first, every session. Update it after every step. This file owns 
 
 ## Gates
 
-| Gate | Status | Route (G1 only) | Approver | Date | Evidence (file, TR ID, version) |
+| Gate | Status | Route (G1 only) | Approver | Date | Evidence (file, test number, version) |
 |---|---|---|---|---|---|
 | G1 Route confirmed | not started | | | | 01 Fit scorecard |
 | G2 Design approved, criteria locked | not started | | | | 05 Acceptance criteria |
@@ -24,7 +24,7 @@ Status values: not started · advisory (saved quick check) · in progress · pas
 
 ## Steps
 
-| Step | Status | Evidence (file, TR ID, version) | Commit or branch |
+| Step | Status | Evidence (file, test number, version) | Commit or branch |
 |---|---|---|---|
 | 01 Prioritize | | | |
 | 02 Discover | | | |

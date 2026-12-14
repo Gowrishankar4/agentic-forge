@@ -1,5 +1,9 @@
 # Changelog
 
+## 1.0.4 — 2026-12-14
+
+- Directory check: test runs are numbered "Test 1, Test 2 …" (no TR prefix, which reads as the tr command) and "Top" became "Main". No change in behaviour.
+
 ## 1.0.3 — 2026-12-14
 
 - Directory check: no "git", "source" or capitals placeholders (AGENT-NAME) left in the plugin text; folders are described in plain words. No change in behaviour.
