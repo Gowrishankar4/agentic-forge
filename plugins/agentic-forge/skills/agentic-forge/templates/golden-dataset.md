@@ -6,7 +6,7 @@ References and redacted examples only. No personal data about customers, supplie
 
 ## Set sizes
 
-| Case type | Improvement set | Held-out set | Held-out target (10 per type, 20 for targets of 95 % or more) |
+| Case type | Improvement set | Held-out set | Held-out target (10 per type, 20 for targets of 95 percent or more) |
 |---|---|---|---|
 
 ## Cases

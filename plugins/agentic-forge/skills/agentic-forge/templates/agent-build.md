@@ -11,6 +11,6 @@ The agent itself: what it is made of and how it changed. Every change raises the
 
 ## Change history
 
-| Agent version | Date | What changed | Why (round, case or Q ID) | Eval run (RUN ID) |
+| Agent version | Date | What changed | Why (round, case or Q ID) | Eval run (EV ID) |
 |---|---|---|---|---|
 | 0.1 | | First prototype | | |

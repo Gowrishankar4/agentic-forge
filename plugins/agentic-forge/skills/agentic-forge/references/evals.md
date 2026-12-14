@@ -19,7 +19,7 @@ The evals turn the locked acceptance criteria into a test the agent can pass or 
 
 ## Size of the held-out set
 
-A target is only meaningful if enough held-out cases test it. Aim for **at least 10 held-out cases per case type**, and at least 20 where the target is 95 % or higher. Start with 30–50 improvement cases for a prototype and grow toward a few hundred as shadow mode adds real errors.
+A target is only meaningful if enough held-out cases test it. Aim for **at least 10 held-out cases per case type**, and at least 20 where the target is 95 percent or higher. Start with 30–50 improvement cases for a prototype and grow toward a few hundred as shadow mode adds real errors.
 
 When a case type has fewer held-out cases than that, say so at the gate: report the count next to the result (for example "5 of 5, 5 cases only") and treat it as indicative. With n cases, one failure moves the rate by 100 ÷ n points. The approver may pass G3 on an indicative result only with the reason recorded; otherwise add held-out cases first.
 
@@ -36,7 +36,7 @@ Write one grader per acceptance criterion in the golden dataset file:
 
 For each case type: **weighted pass rate = sum of the weights of the checks passed ÷ sum of the weights of all checks**, across the cases of that type. A critical error anywhere fails the whole run, whatever the rate.
 
-Example: three cases, each with one check of weight 1 (wrong reason code) and one of weight 3 (wrong approve-or-hold decision). Two cases pass both; one passes the reason code but fails the decision. Rate = (4 + 4 + 1) ÷ 12 = 75 %.
+Example: three cases, each with one check of weight 1 (wrong reason code) and one of weight 3 (wrong approve-or-hold decision). Two cases pass both; one passes the reason code but fails the decision. Rate = (4 + 4 + 1) ÷ 12 = 75 percent.
 
 ## Model-graded checks
 

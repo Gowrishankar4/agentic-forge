@@ -17,7 +17,7 @@ Take one AI agent from idea to production. Adapted from the forward-deployed-eng
 4. **Real cases beat invented ones.** The golden dataset comes from real work, redacted. Invented cases are fine only for the first prototype.
 5. **One folder, one truth.** Each agent has one folder of shared state. Every fact has one owning file; everything else refers to it. The Progress file is read first in every session.
 6. **Size by risk, not by audience.** Full if the agent can move money, touch personal data, act for customers or change an audited control; Lite otherwise. When unsure, recommend Full. Lite skips what the job does not need, never the gates.
-7. **No sensitive values.** Files hold references and redacted examples only: no personal data about customers, suppliers or cases, and no passwords, access keys or account numbers. Use placeholders such as CUSTOMER_NAME. Staff names appear only for roles and approvals.
+7. **No sensitive values.** Files hold references and redacted examples only: no personal data about customers, suppliers or cases, and no passwords, access keys or account numbers. Use plain placeholders such as "Customer A" or "Supplier 7". Staff names appear only for roles and approvals.
 8. **Short messages.** Lead with where things stand, then one question.
 
 ## Every question is click-to-answer

@@ -35,6 +35,8 @@ RULES = [
     ("script wording", re.compile(r"\b(scripts?|shell|bash|powershell|terminal command)\b", re.I)),
     ("token / secret value wording", re.compile(r"\btokens?\b", re.I)),
     ("odd link", re.compile(r"\]\([^)]*\s[^)]*\)")),
+    ("Dockerfile or shell keyword in capitals", re.compile(r"\b(RUN|CMD|ENTRYPOINT|EXPORT|SET|ECHO|COPY|ADD|ENV|ARG)\b")),
+    ("percent sign (reads as a %VARIABLE%)", re.compile(r"%")),
 ]
 
 TEXT_EXT = {".md", ".json", ".yml", ".yaml", ".txt"}

@@ -4,7 +4,7 @@ A summary for the G5 decision. Every value is quoted with its ID and source; the
 
 ## Criteria against evidence
 
-| ID (AC, critical E, HC, AR, BM) | Target | Evals (RUN ID) | Shadow | Pass |
+| ID (AC, critical E, HC, AR, BM) | Target | Evals (EV ID) | Shadow | Pass |
 |---|---|---|---|---|
 
 ## Changes since lock
