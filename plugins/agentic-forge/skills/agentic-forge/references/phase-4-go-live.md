@@ -2,17 +2,21 @@
 
 Goal: a sign-off that is almost mechanical, because the criteria were agreed in Phase 2 and the evidence gathered in Phase 3. Ends at gate G5.
 
+## First: draft the rollout plan and name the runbook owners
+
+G5 needs a rollback trigger, a trained team and named owners, and those come from Steps 12 and 13. So before the sign-off pack, follow `references/phase-5-sustain.md` to **draft** the rollout plan (style, review taper, cutover, rollback trigger, training plan) and the runbook (technical lead and expert lead, checks, alerts). They are carried out after G5.
+
 ## Step 11 — Finalize the go-live sign-off
 
 Fill `templates/signoff-pack.md`:
 
-1. **Criteria against evidence.** One row per locked criterion: target, result in evals (G3), result in shadow mode (G4), pass or fail, and where the evidence lives.
+1. **Criteria against evidence.** One row per AC, critical E, HC, AR and BM ID: target, result in evals (RUN ID), result in shadow mode, pass or fail. This file is a summary: quote each value with its ID and source; the owning files stay the truth.
 2. **Changes since lock.** Every approved change to the criteria, with approver, date and reason.
 3. **Open risks.** Known failure types, their weight, and the control that catches them.
 4. **Operations ready.** All must be yes:
-   - a named operations owner,
-   - a specific rollback trigger (what number or event stops the agent),
-   - a trained team that knows how to watch, correct and stop the agent,
+   - a named operations owner (the runbook's technical lead unless the runbook names someone else),
+   - a specific rollback trigger (from the rollout plan draft),
+   - a trained team, or a training date before the first rollout stage (from the rollout plan draft),
    - current governance documents (procedure, risk record, access list).
 5. **One decision owner.** Name the single person who decides go or no-go.
 
@@ -26,4 +30,4 @@ Flag each blocker in the Progress file with an owner and a date as soon as it ap
 
 ## Gate G5 — go-live sign-off
 
-Show the pack summary in five lines: criteria met (count of total), critical errors (must be zero), shadow result against the current process, rollback trigger, operations owner. Ask the decision owner for go or no-go. Record the decision, the name and the date.
+Show the pack summary in five lines: criteria met (count of total), critical errors (must be zero), shadow result against the current process, rollback trigger, operations owner. Ask the decision owner for go or no-go (in Full, with the risk or compliance contact). Record the decision in the Progress gate table. A no-go is recorded as "not passed" with the reason and what must change.

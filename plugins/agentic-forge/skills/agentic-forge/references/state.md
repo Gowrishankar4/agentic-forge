@@ -2,39 +2,57 @@
 
 One folder per agent holds everything. Any person or agent session continues from it. Default location: `forge/AGENT-NAME/` in the project (ask the user; a shared drive or another repository is fine).
 
-## Files and what each one owns
+## Creating the files
 
-Create each file from the matching template in `templates/` when its step starts.
+At the start, create only **00 Progress** and **00 Brief**. Create every other file from its template when its step starts. Files are named by the step that creates them, so the number always means the same thing:
 
-| File in the agent folder | Template | Owns |
+| File in the agent folder | Template | Created at | Owns |
+|---|---|---|---|
+| 00 Progress | `templates/progress.md` | Start | Current step, **gate decisions**, next action, open questions list, blockers (B), agent version in use, evidence and commits. Read first, every session. |
+| 00 Brief | `templates/brief.md` | Start | Name, idea, owner, experts, approvers, risk contact, size, location, assumptions (A) |
+| 01 Fit scorecard | `templates/fit-scorecard.md` | Step 01 | Simpler-fix test, scores, size and sensitive-data note |
+| 02 Requirement document | `templates/requirement-document.md` | Step 02 | Problem, current state, baseline, scope, requirements (R), guardrails, roles, timeline, open questions (Q) |
+| 03 Architecture | `templates/architecture.md` | Step 03 | Current and target process, triggers, tools, decisions, escalation, roles |
+| 04 Platform | `templates/platform.md` | Step 04 | Connectors, runtime, hosting, what is shared |
+| 05 Acceptance criteria | `templates/acceptance-criteria.md` | Step 05 | Targets (AC), error types and weights (E), human checkpoints (HC), access rights (AR), business metrics (BM), criteria version and change log |
+| 06 Agent build | `templates/agent-build.md` | Step 06 | Agent version, model version, where instructions, tools, skills and knowledge live, change history |
+| 07 Golden dataset | `templates/golden-dataset.md` | Step 07 | Cases (C), graders, improvement and held-out sets, dataset version |
+| 08 Improvement log | `templates/improvement-log.md` | Step 08 | Budget, end rule, rounds, eval runs (RUN) |
+| 09 Production checklist | `templates/production-checklist.md` | Step 09 | Production setup and smoke test |
+| 10 Shadow scorecard | `templates/shadow-scorecard.md` | Step 10 | Shadow sample and grading against the current process |
+| 11 Sign-off pack | `templates/signoff-pack.md` | Step 11 | The G5 summary: criteria against evidence, readiness |
+| 12 Rollout plan | `templates/rollout-plan.md` | Step 11 (drafted for G5) | Rollout style, review taper, cutover, rollback |
+| 13 Runbook | `templates/runbook.md` | Step 11 (owners named for G5) | Owners, checks, alerts, change process |
+
+## IDs
+
+| Prefix | Thing | Owner file |
 |---|---|---|
-| Progress | `templates/progress.md` | Current phase and step, gate status, next action, blockers, evidence and commits. Read first, every session. |
-| Brief | `templates/brief.md` | Name, idea, owner, approvers, size, location |
-| Fit scorecard | `templates/fit-scorecard.md` | Simpler-fix test, scores, route (G1) |
-| Requirement document | `templates/requirement-document.md` | Problem, current state, baseline, scope, guardrails, roles, timeline, open questions |
-| Architecture | `templates/architecture.md` | Current and target process, triggers, tools, decisions, escalation, roles |
-| Platform | `templates/platform.md` | Connectors, runtime, hosting, what is shared |
-| Acceptance criteria | `templates/acceptance-criteria.md` | Targets, critical errors and weights, human checkpoints, access rights, metrics, lock and change log (G2) |
-| Golden dataset | `templates/golden-dataset.md` | Cases, graders, held-out set, version |
-| Improvement log | `templates/improvement-log.md` | Budget, end rule, one row per round, G3 run |
-| Production checklist | `templates/production-checklist.md` | Production setup and smoke test |
-| Shadow scorecard | `templates/shadow-scorecard.md` | Live grading against the current process (G4) |
-| Sign-off pack | `templates/signoff-pack.md` | Criteria against evidence, readiness, decision (G5) |
-| Rollout plan | `templates/rollout-plan.md` | Rollout style, review taper, cutover, rollback |
-| Runbook | `templates/runbook.md` | Owners, checks, alerts, change process |
+| R | Requirement | 02 Requirement document |
+| Q | Open question | 02 Requirement document |
+| A | Assumption ("you decide") | 00 Brief |
+| B | Blocker or risk | 00 Progress |
+| AC | Accuracy target | 05 Acceptance criteria |
+| E | Error type, with its weight | 05 Acceptance criteria |
+| HC | Human checkpoint | 05 Acceptance criteria |
+| AR | Access right | 05 Acceptance criteria |
+| BM | Business metric | 05 Acceptance criteria |
+| C | Golden case | 07 Golden dataset |
+| RUN | Eval or shadow run | 08 Improvement log |
+| G | Gate decision | 00 Progress |
 
-Name the files in the folder with a number for order, for example 00 Progress, 01 Brief, 02 Fit scorecard.
+Improvement rounds are written "Round 3", never with a prefix, so they cannot be confused with requirements.
 
 ## One fact, one owner
 
-Each fact lives in the file that owns it. Other files refer to it by its ID (R1 for a requirement, AC1 for a criterion, E1 for an error type, C12 for a case, G2 for a gate). Never copy a fact into a second file.
+Each fact lives in the file that owns it. Other files refer to it by its ID. Two files are **summaries**: the Progress file and the Sign-off pack. They may repeat a value only next to its ID and source (for example "AC2 target 92 %, result 94 % in RUN-14"). If a summary and the owner disagree, the owner is right and the summary is corrected.
 
-After any change: update the owner, then every file that refers to that ID, then the Progress file (phase, next action, gate status). If a change makes a passed gate depend on something that changed, mark the gate "needs re-approval".
+After any change: update the owner, then every file that refers to that ID, then the Progress file (step, next action, gate status). If a change affects a passed gate, follow `references/gates.md`.
 
 ## Progress and git
 
-Every step row in the Progress file has: status, evidence (file, run, version), and the git commit or branch when the work is in a repository. When work was done but not committed, record what changed and which runs were made, and say it is not committed yet.
+Every step row in the Progress file has: status, evidence (file, RUN ID, version), and the git commit or branch when the work is in a repository. When work was done but not committed, record what changed and which runs were made, and say it is not committed yet.
 
 ## Before ending a session
 
-Update the Progress file so the next session can start from it alone: where things stand, the next action, who is waited on, and anything not yet written down.
+Update the Progress file so the next session can start from it alone: where things stand, the next action, who is waited on, the open question and blocker IDs, the agent version in use, and anything not yet written down.

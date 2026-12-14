@@ -1,11 +1,13 @@
-# Fit scorecard — AGENT-NAME
+# 01 Fit scorecard — AGENT-NAME
+
+Scores marked "(inferred)" were not asked directly; "?" means unknown (scores 0, listed as a gap); "not scored" means the quick check ended early. Quick checks are advisory; the route is decided at G1 (see 00 Progress).
 
 ## Simpler-fix test
 
 | Process step | Fixed or judgment | Simpler fix that would do it (if any) |
 |---|---|---|
 
-Result: agent needed · simpler fix (name it) · mixed (agent for steps …)
+Result: simpler fix (overrides the scores → Redirect) · mixed (agent for the judgment steps only; scores below cover those steps) · agent
 
 ## Technical fit (1–3 each, out of 15)
 
@@ -27,9 +29,9 @@ Result: agent needed · simpler fix (name it) · mixed (agent for steps …)
 | Compensating controls | | |
 | Durability | | |
 
-## Readiness (0–1 each, out of 5)
+## Readiness (1, 0.5 or 0 each, out of 5)
 
-| Check | Score | Missing — owner — date |
+| Check | Score | Gap — owner (or role) — due |
 |---|---|---|
 | Systems | | |
 | Process knowledge | | |
@@ -37,8 +39,14 @@ Result: agent needed · simpler fix (name it) · mixed (agent for steps …)
 | People | | |
 | Security and compliance | | |
 
-## Verdict — G1
+## Size and sensitive data
 
-- **Route:** Build · Delay · Redirect · Backlog
+- **Size the risk rule gives:** Full · Lite — because
+- **Real cases contain personal or regulated data:** yes · no · unknown
+
+## Verdict
+
+- **Recommended route:** Build · Delay · Redirect · Backlog
+- **Rule that decided it:** (route check 1 to 5 in the Phase 1 guide)
 - **Reasons (two or three):**
-- **Approver and date:**
+- **Next step offered:**

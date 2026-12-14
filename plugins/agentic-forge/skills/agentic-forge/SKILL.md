@@ -16,19 +16,19 @@ Take one AI agent from idea to production. Adapted from the forward-deployed-eng
 3. **Evidence or it did not happen.** Every gate cites evidence: a scorecard, an eval run, a shadow result, a named approver and a date. Never skip a gate. Never mark a step done without evidence.
 4. **Real cases beat invented ones.** The golden dataset comes from real work, redacted. Invented cases are fine only for the first prototype.
 5. **One folder, one truth.** Each agent has one folder of shared state. Every fact has one owning file; everything else refers to it. The Progress file is read first in every session.
-6. **Size to the job.** Lite for a solo or internal agent; Full for a regulated or customer-facing one. Lite skips what the job does not need, never the gates.
-7. **No sensitive values.** Files hold references and redacted examples only: no personal data, passwords, access keys or customer records. Use placeholders such as CUSTOMER_NAME.
+6. **Size by risk, not by audience.** Full if the agent can move money, touch personal data, act for customers or change an audited control; Lite otherwise. When unsure, recommend Full. Lite skips what the job does not need, never the gates.
+7. **No sensitive values.** Files hold references and redacted examples only: no personal data about customers, suppliers or cases, and no passwords, access keys or account numbers. Use placeholders such as CUSTOMER_NAME. Staff names appear only for roles and approvals.
 8. **Short messages.** Lead with where things stand, then one question.
 
 ## Every question is click-to-answer
 
-Every question is multiple choice, answered by clicking: 2–4 options, the recommended one first and marked "(Recommended)", plus "Other — type your own". Use the agent's built-in question tool with clickable options; without one, ask one question per message with numbered options. Never list several questions for coded replies like "1a 2c". "You decide" is fine: take the recommendation and record it as an assumption. Details: `references/asking.md`.
+Every question is multiple choice, answered by clicking: 2–4 options plus "Other — type your own". Decisions put the recommended option first, marked "(Recommended)"; fact questions mark no recommendation. Use the agent's built-in question tool with clickable options; without one, ask one question per message with numbered options. Never list several questions for coded replies like "1a 2c". "You decide" is fine: take the recommendation and record it as an assumption. Details: `references/asking.md`.
 
 ## Modes
 
 | The user says | Do |
 |---|---|
-| "Is this agent-shaped?", "should this be an agent?" | **Quick check** only: `references/phase-1-prioritize.md`, fit scorecard, verdict. About two minutes. Offer to start the full journey if the verdict is Build. |
+| "Is this agent-shaped?", "should this be an agent?" | **Quick check** only: up to four questions, fit scorecard, an advisory verdict and a next step for that verdict (`references/phase-1-prioritize.md`). About two minutes. |
 | "Forge an agent", "take this to production", a new agent idea | **Full journey** from Phase 1. |
 | "Where are we?", "status" | Read the Progress file; report phase, gate status, next action, blockers, in five lines or fewer. |
 | "Next", "continue" | Read the Progress file; continue the next step. |
@@ -37,8 +37,9 @@ Every question is multiple choice, answered by clicking: 2–4 options, the reco
 ## Start or resume
 
 1. Look for an agent folder (default location: `forge/AGENT-NAME/` in the project). If one exists, read its Progress file first and resume. Never start over silently.
-2. New agent: ask, one clickable question at a time, for the agent's working name, the business owner (a named person, the DRI), the approver for each gate (one person can hold several), the size (Lite or Full), and where the folder lives. Then create the folder from `templates/` as described in `references/state.md`.
-3. Record every answer in the Brief (`templates/brief.md`). Show it in five lines and ask to approve.
+2. New agent: ask, one clickable question at a time: working name, the idea in one sentence, who asked for it, the business owner (one named person, the DRI), the experts and the time they can give, the approver for each gate (one person can hold several), the size (by risk, see principle 6), for Full the risk or compliance contact, and where the folder lives.
+3. Create the folder with only the Progress file and the Brief (`references/state.md`); every other file is created when its step starts. Record the answers in the Brief and ask the business owner to approve it, shown in five lines.
+4. Coming from a quick check: carry the scorecard over as the Step 01 draft (mark scores the user was not asked about as inferred), ask the questions above, then confirm the open checks and put the route to the G1 approver. The quick-check verdict is advisory; G1 is the decision.
 
 ## The five phases
 
@@ -49,14 +50,16 @@ Read the phase reference before each phase and follow it step by step.
 | 1 Prioritize | 01 Agent-shaped? Ready to build? | `references/phase-1-prioritize.md` | G1: route decided |
 | 2 Discover and design | 02 Discover · 03 Agent architecture · 04 Platform · 05 Acceptance criteria | `references/phase-2-design.md` | G2: design approved, criteria locked |
 | 3 Build and prove | 06 Prototype · 07 Evals · 08 Improvement rounds · 09 Production setup · 10 Shadow mode | `references/phase-3-build-prove.md`, `references/evals.md` | G3: evals pass · G4: shadow pass |
-| 4 Go live | 11 Sign-off | `references/phase-4-go-live.md` | G5: go-live sign-off |
-| 5 Sustain | 12 Rollout · 13 Maintain | `references/phase-5-sustain.md` | Owner named, runbook live |
+| 4 Go live | 11 Sign-off (with the rollout plan and runbook owners drafted first) | `references/phase-4-go-live.md` | G5: go-live sign-off |
+| 5 Sustain | 12 Rollout · 13 Maintain | `references/phase-5-sustain.md` | Rollout done, runbook live |
+
+Steps 12 and 13 are **planned before G5** (the sign-off needs a rollback trigger, a trained team and named owners) and **carried out after it**.
 
 Gates, approvals and the change rule: `references/gates.md`.
 
 ## After every step
 
-1. Write the result in its owning file (`references/state.md` lists which file owns which fact).
+1. Write the result in its owning file (`references/state.md` lists which file owns which fact). Changes to the agent itself (instructions, tools, skills, knowledge, model version) go in the Agent build file with a new agent version.
 2. Update the Progress file: step status, evidence, next action, blockers, and the git commit if there is one.
 3. Tell the user in four lines or fewer: what was done, the evidence, what is next. Ask one clickable question when a decision is needed.
 

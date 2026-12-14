@@ -1,29 +1,28 @@
-# Sign-off pack — AGENT-NAME
+# 11 Sign-off pack — AGENT-NAME
+
+A summary for the G5 decision. Every value is quoted with its ID and source; the owning files stay the truth.
 
 ## Criteria against evidence
 
-| Criterion | Target | Evals (G3) | Shadow (G4) | Pass | Evidence |
-|---|---|---|---|---|---|
+| ID (AC, critical E, HC, AR, BM) | Target | Evals (RUN ID) | Shadow | Pass |
+|---|---|---|---|---|
 
 ## Changes since lock
-(From the change log of the acceptance criteria.)
+(See the change log in 05 Acceptance criteria: versions and dates.)
 
 ## Open risks
 
-| Failure type | Weight | Control that catches it |
-|---|---|---|
+| B ID | Failure type or risk | Weight | Control that catches it |
+|---|---|---|---|
 
-## Operations ready
+## Operations ready (drafted before G5)
 
-| Item | Yes or no | Detail |
+| Item | Yes or no | Where |
 |---|---|---|
-| Named operations owner | | |
-| Rollback trigger defined | | |
-| Team trained | | |
+| Named operations owner | | 13 Runbook |
+| Rollback trigger defined | | 12 Rollout plan |
+| Team trained, or training dated before the first stage | | 12 Rollout plan |
 | Governance documents current | | |
 
-## Decision — G5
-
-- **Decision owner:**
-- **Go or no-go:**
-- **Date:**
+## Decision
+(Recorded in the G5 row of 00 Progress: decision owner, go or no-go, date, reason.)

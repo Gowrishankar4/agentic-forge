@@ -1,6 +1,6 @@
 # Phase 5 — Sustain (Steps 12–13)
 
-Goal: roll the agent out safely and keep it good after launch.
+Goal: roll the agent out safely and keep it good after launch. Both steps are **drafted before G5** (`references/phase-4-go-live.md`) and **carried out after it**.
 
 ## Step 12 — Plan the rollout
 
@@ -12,6 +12,7 @@ Fill `templates/rollout-plan.md`. Ask one clickable question for the rollout sty
 
 Then plan:
 
+- **Business metrics marked "confirmed in rollout":** measure them in the first stage and compare with the G4 projection.
 - **Human review:** keep it on every case at first; reduce it step by step as trust is earned, with the rule for each step written down (for example: after 500 cases with no critical error, review one case in ten).
 - **Cutover:** what happens to cases already in progress on the day.
 - **Rollback trigger:** the specific number or event that stops the agent, and who pulls it.
@@ -24,7 +25,7 @@ Fill `templates/runbook.md`. Name two owners **before launch**: a technical lead
 Bring the agent into the normal release process:
 
 - **Sampled checks:** experts review a regular sample of live cases on the shadow rubric.
-- **Regression evals on every change:** instructions, tools, skills, knowledge and model upgrades all rerun the full set before release.
+- **Regression evals on every change:** instructions, tools, skills, knowledge and model upgrades all run the improvement set (and the held-out set for big changes) before release, with a new agent version in the Agent build file.
 - **Alerts:** quality drift (score on sampled cases falls), cost drift (cost per case rises), and volume spikes.
 - **Keep the procedure and the instructions in step:** when the business process changes, update the written procedure and the agent's instructions together, and add cases for the change.
 - **Grow the golden dataset:** every real error found after launch becomes a new case.

@@ -1,28 +1,30 @@
-# Progress — AGENT-NAME
+# 00 Progress — AGENT-NAME
 
-Read this file first, every session. Update it after every step.
+Read this file first, every session. Update it after every step. This file owns the gate decisions and blockers; for everything else it points to the owning file by ID.
 
 - **Size:** Lite · Full
-- **Current phase and step:**
+- **Current step:**
 - **Next action:**
 - **Waiting on:** (person, what, since when)
+- **Agent version in use:** (see 06 Agent build)
+- **Open questions:** (Q IDs, owner, due — details in 02 Requirement document)
 - **Last updated:**
 
 ## Gates
 
-| Gate | Status | Approver | Date | Evidence |
-|---|---|---|---|---|
-| G1 Route decided | not started | | | Fit scorecard |
-| G2 Design approved, criteria locked | not started | | | Acceptance criteria |
-| G3 Evals pass (held-out) | not started | | | Improvement log |
-| G4 Shadow pass | not started | | | Shadow scorecard |
-| G5 Go-live sign-off | not started | | | Sign-off pack |
+| Gate | Status | Route (G1 only) | Approver | Date | Evidence (file, RUN ID, version) |
+|---|---|---|---|---|---|
+| G1 Route confirmed | not started | | | | 01 Fit scorecard |
+| G2 Design approved, criteria locked | not started | | | | 05 Acceptance criteria |
+| G3 Held-out set passes | not started | | | | 08 Improvement log |
+| G4 Shadow pass | not started | | | | 10 Shadow scorecard |
+| G5 Go-live sign-off | not started | | | | 11 Sign-off pack |
 
-Status values: not started · in progress · passed · needs re-approval · sent back.
+Status values: not started · advisory (saved quick check) · in progress · passed · not passed (date, reason) · needs re-approval · sent back (to step). Earlier attempts stay in the table as their own rows.
 
 ## Steps
 
-| Step | Status | Evidence (file, run, version) | Commit or branch |
+| Step | Status | Evidence (file, RUN ID, version) | Commit or branch |
 |---|---|---|---|
 | 01 Prioritize | | | |
 | 02 Discover | | | |
@@ -34,14 +36,15 @@ Status values: not started · in progress · passed · needs re-approval · sent
 | 08 Improvement rounds | | | |
 | 09 Production setup | | | |
 | 10 Shadow mode | | | |
-| 11 Go-live sign-off | | | |
+| 11 Go-live sign-off (with 12 and 13 drafted) | | | |
 | 12 Rollout | | | |
 | 13 Maintain | | | |
 
 ## Blockers and risks
 
-| ID | Blocker or risk | Owner | Raised | Due |
-|---|---|---|---|---|
+| ID | Blocker or risk | Owner | Raised | Due | Status |
+|---|---|---|---|---|---|
+| B1 | | | | | |
 
 ## Reusable parts produced
 

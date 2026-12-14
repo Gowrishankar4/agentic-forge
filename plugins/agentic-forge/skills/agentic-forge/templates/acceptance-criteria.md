@@ -1,39 +1,42 @@
-# Acceptance criteria — AGENT-NAME
+# 05 Acceptance criteria — AGENT-NAME
 
-**Status:** draft · LOCKED (G2) — **Version:** 1 — **Approver and date:**
+**Status:** draft · LOCKED — **Version:** 1 — **Locked at G2** (see 00 Progress)
 
 ## Accuracy targets
 
-| ID | Case type | Target | Measured by |
+| ID | Case type | Target | Measured by (grader) |
 |---|---|---|---|
 | AC1 | | | |
 
-## Critical errors (must never happen)
+## Error types and weights
 
-| ID | Error | Why it is critical | Weight |
-|---|---|---|---|
-| E1 | | | fails the run |
-
-## Other error types
-
-| ID | Error | Weight |
-|---|---|---|
+| ID | Error | Critical? | Why | Weight |
+|---|---|---|---|---|
+| E1 | | yes | | fails the run |
+| E2 | | no | | |
 
 ## Human checkpoints
-(Where a person reviews or approves, and who.)
+
+| ID | Where a person reviews or approves | Who |
+|---|---|---|
+| HC1 | | |
 
 ## Access rights
-(What the agent may read, write and trigger, and as whom.)
+
+| ID | The agent may (read · write · trigger) | System | As whom |
+|---|---|---|---|
+| AR1 | | | |
 
 ## Interaction design
 (How people start, watch and correct the agent.)
 
 ## Business metrics
 
-| Metric | Baseline | Target |
-|---|---|---|
+| ID | Metric | Baseline (from 02) | Target | Measurable in shadow, or confirmed in rollout |
+|---|---|---|---|---|
+| BM1 | | | | |
 
 ## Change log (after lock)
 
-| Version | Change (from → to) | Reason | Approver | Date |
-|---|---|---|---|---|
+| Version | ID changed | From → to | Reason | Requested by | Approved by | Date | Gates to pass again |
+|---|---|---|---|---|---|---|---|

@@ -8,9 +8,9 @@ Start the Requirement document (`templates/requirement-document.md`) on day one 
 
 1. **Interview.** Click-to-answer questions with the business owner and experts. Read any written procedure first and ask only what is missing. If the Agentic Prompt skill is available, run it in handoff mode and place its approved spec here.
 2. **Walk the work end to end.** Ask the experts to describe real cases from start to finish: inputs, systems touched, decisions, hand-offs, exceptions.
-3. **Record the baseline.** Volume (cases per week), cycle time, error rate and quality as they are today, with where each number came from. Missing numbers become open questions with an owner.
+3. **Record the baseline.** Volume (cases per week), cycle time and error rate as they are today, with where each number came from. Quality is measured later, on the shadow rubric. Missing numbers become open questions (Q) with an owner.
 
-The Requirement document covers: business problem, current state, proposed scope and out of scope, guardrails, evals plan, security, roles, timeline, assumptions and open questions.
+The Requirement document covers: business problem, current state, baseline, proposed scope and out of scope, requirements, guardrails, evals plan, security, what each role does in this agent, timeline and open questions. People's names and assumptions live in the Brief.
 
 ## Step 03 — Design the agent architecture
 
@@ -34,13 +34,13 @@ Fill `templates/platform.md`.
 
 Fill `templates/acceptance-criteria.md` with the business owner, the experts and risk or compliance. Agree in writing:
 
-- **Accuracy targets** per case type.
-- **Critical errors:** the mistakes that must never happen, agreed with risk and compliance, each with a cost weight.
-- **Human checkpoints:** where a person must review or approve.
-- **Access rights:** what the agent may read, write and trigger, and as whom.
+- **Accuracy targets (AC)** per case type.
+- **Error types (E):** each mistake the agent could make, with a cost weight. **Critical errors** are the ones that must never happen, agreed with risk and compliance; one critical error fails a run.
+- **Human checkpoints (HC):** where a person must review or approve.
+- **Access rights (AR):** what the agent may read, write and trigger, and as whom.
 - **Interaction design:** how people start, watch and correct the agent.
-- **Business metrics:** the baseline numbers the agent must beat, and by how much.
+- **Business metrics (BM):** the baseline numbers the agent must beat, and by how much. Mark each one **measurable in shadow** (for example the agent's own handling time) or **confirmed in rollout** (outcomes that need the agent's output to be acted on, such as end-to-end cycle time).
 
 ## Gate G2 — design approved, criteria locked
 
-Show a five-line summary: scope, architecture in one line, platform in one line, the top accuracy target, the critical errors. Ask the approver to approve. On approval, mark the Acceptance criteria file **LOCKED** with the approver and date. From here on, any change follows the change rule in `references/gates.md`.
+Show a five-line summary: scope, architecture in one line, platform in one line, the top accuracy target, the critical errors. Ask the approver to approve (in Full, with the risk or compliance contact). On approval, mark the Acceptance criteria file **LOCKED, version 1**, and record the decision in the Progress gate table. From here on, any change follows the change rule in `references/gates.md`.

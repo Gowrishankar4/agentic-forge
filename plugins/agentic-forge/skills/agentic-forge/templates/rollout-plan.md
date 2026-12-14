@@ -1,4 +1,4 @@
-# Rollout plan — AGENT-NAME
+# 12 Rollout plan — AGENT-NAME
 
 - **Style:** by case type · time-boxed pilot · all at once
 - **Order of case types (best in shadow first):**

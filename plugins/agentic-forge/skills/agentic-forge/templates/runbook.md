@@ -1,8 +1,9 @@
-# Runbook — AGENT-NAME
+# 13 Runbook — AGENT-NAME
 
-- **Technical lead:**
+- **Technical lead:** (named before G5)
 - **Expert lead:**
-- **Named before launch on:**
+- **Operations owner:** (the technical lead unless named here)
+- **Owners named on:**
 
 ## Regular checks
 
@@ -15,7 +16,7 @@
 
 ## Every change (instructions, tools, skills, knowledge, model version)
 
-1. Rerun the full golden dataset; the held-out set for big changes.
+1. Raise the agent version in 06 Agent build; run the improvement set, and the held-out set for big changes.
 2. No new critical errors, no open regressions.
 3. Record the run and the change in the improvement log.
 4. Release through the normal release process.

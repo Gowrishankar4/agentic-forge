@@ -1,4 +1,4 @@
-# Requirement document — AGENT-NAME
+# 02 Requirement document — AGENT-NAME
 
 Started on day one; filled as discovery goes on.
 
@@ -13,7 +13,7 @@ Started on day one; filled as discovery goes on.
 | Volume (cases per week) | | |
 | Cycle time | | |
 | Error rate | | |
-| Quality | | |
+| Quality | measured later, on the shadow rubric | |
 
 ## Scope
 - **In scope:**
@@ -34,15 +34,16 @@ Started on day one; filled as discovery goes on.
 ## Security
 ## Roles
 
-| Role | Person | Time set aside |
-|---|---|---|
-| Business owner | | |
-| Expert | | |
-| Technical lead | | |
-| Risk or compliance | | |
+Names and time set aside live in 00 Brief. Here, what each role does for this agent:
+
+| Role | Responsibilities in this agent |
+|---|---|
+| Business owner | |
+| Experts | |
+| Technical lead | |
+| Risk or compliance | |
 
 ## Timeline
-## Assumptions
 ## Open questions
 
 | ID | Question | Owner | Due |

@@ -1,21 +1,28 @@
-# Golden dataset — AGENT-NAME
+# 07 Golden dataset — AGENT-NAME
 
-**Version:** 1 — **Cases:** 0 (held-out: 0) — **Sensitive-data handling agreed with:**
+**Dataset version:** 1 — **Sensitive-data handling agreed with:**
 
-References and redacted examples only. No personal data, account numbers or secrets.
+References and redacted examples only. No personal data about customers, suppliers or cases; no account numbers or secrets.
+
+## Set sizes
+
+| Case type | Improvement set | Held-out set | Held-out target (10 per type, 20 for targets of 95 % or more) |
+|---|---|---|---|
 
 ## Cases
 
-| ID | Case type | Input (reference to frozen snapshot) | Expected result | Reason (who confirmed) | Error type if wrong | Weight | Held-out |
-|---|---|---|---|---|---|---|---|
-| C1 | | | | | | | no |
+| ID | Case type | Set (improvement · held-out) | Input (reference to frozen snapshot) | Expected result | Reason (who confirmed) | Error types possible (E IDs) |
+|---|---|---|---|---|---|---|
+| C1 | | improvement | | | | |
 
 ## Graders (one per criterion)
 
-| Criterion | What is checked | How (exact, rule, expert or model with rubric) | Pass example | Fail example | Weight |
+| Criterion | What is checked | How (exact, rule, expert, or model with rubric) | Pass example | Fail example | Failure counts as (E ID) |
 |---|---|---|---|---|---|
+
+Weights come from 05 Acceptance criteria; they are not copied here.
 
 ## Version log
 
-| Version | Change | Reason | Date |
-|---|---|---|---|
+| Version | Change | Reason | Agreed by | Date |
+|---|---|---|---|---|

@@ -1,22 +1,31 @@
-# Shadow scorecard — AGENT-NAME
+# 10 Shadow scorecard — AGENT-NAME
 
 The agent runs on live cases; its outputs are not acted on.
 
-- **Period or case count agreed:**
-- **Rubric:** the same graders as the golden dataset
+## Plan
 
-## Results
+- **Period:**
+- **Graded sample per case type:** (at least 30, or all if fewer)
+- **Expert hours needed vs set aside (00 Brief):**
+- **Rubric:** the graders in 07 Golden dataset
 
-| Case type | Cases | Agent pass rate | Current process pass rate | Agent critical errors |
+## Results (graded sample)
+
+| Case type | Live cases | Graded | Agent weighted pass rate | Current process pass rate | Agent critical errors |
+|---|---|---|---|---|---|
+
+## Business metrics
+
+| BM ID | Measurable in shadow? | Agent | Current process | Result or projection |
 |---|---|---|---|---|
+
+Metrics confirmed in rollout are projections here, with a check in the first rollout stage and a blocker or risk ID in 00 Progress.
 
 ## Errors added to the golden dataset
 
-| Live case reference | New case ID | Error type |
-|---|---|---|
+| Live case reference | New case ID | Set | Error type |
+|---|---|---|---|
 
-## G4
+## Held-out run on the release version
 
-- **Criteria met on live cases:**
-- **Business metrics against the current process:**
-- **Approver and date:**
+- **RUN ID and result:** (see 08 Improvement log)
