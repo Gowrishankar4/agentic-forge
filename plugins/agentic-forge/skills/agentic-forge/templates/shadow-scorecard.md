@@ -28,4 +28,4 @@ Metrics confirmed in rollout are projections here, with a check in the first rol
 
 ## Held-out run on the release version
 
-- **EV ID and result:** (see 08 Improvement log)
+- **TR ID and result:** (see 08 Improvement log)

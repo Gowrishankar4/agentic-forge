@@ -1,6 +1,6 @@
-# Evals — golden dataset, graders, runs
+# Testing — golden dataset, graders, runs
 
-The evals turn the locked acceptance criteria into a test the agent can pass or fail. Record cases and graders in the golden dataset file, runs in the improvement log.
+The tests turn the locked acceptance criteria into a test the agent can pass or fail. Record cases and graders in the golden dataset file, runs in the improvement log.
 
 ## Two sets, always named
 

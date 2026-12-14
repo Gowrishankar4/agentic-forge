@@ -25,11 +25,11 @@ Fill `templates/runbook.md`. Name two owners **before launch**: a technical lead
 Bring the agent into the normal release process:
 
 - **Sampled checks:** experts review a regular sample of live cases on the shadow rubric.
-- **Regression evals on every change:** instructions, tools, skills, knowledge and model upgrades all run the improvement set (and the held-out set for big changes) before release, with a new agent version in the Agent build file.
+- **Regression tests on every change:** instructions, tools, skills, knowledge and model upgrades all run the improvement set (and the held-out set for big changes) before release, with a new agent version in the Agent build file.
 - **Alerts:** quality drift (score on sampled cases falls), cost drift (cost per case rises), and volume spikes.
 - **Keep the procedure and the instructions in step:** when the business process changes, update the written procedure and the agent's instructions together, and add cases for the change.
 - **Grow the golden dataset:** every real error found after launch becomes a new case.
 
 ## A repeatable process is an output too
 
-Besides the agent, the journey leaves reusable parts: the fit scorecard, connectors, runtime, eval set, criteria framework, runbooks, and a team that knows the method. At the end, list them in the Progress file so the next agent starts faster.
+Besides the agent, the journey leaves reusable parts: the fit scorecard, connectors, runtime, test set, criteria framework, runbooks, and a team that knows the method. At the end, list them in the Progress file so the next agent starts faster.

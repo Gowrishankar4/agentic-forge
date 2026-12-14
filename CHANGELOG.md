@@ -1,8 +1,13 @@
 # Changelog
 
+## 1.0.2 — 2026-12-14
+
+- Directory check: "eval" and "history" are shell command names, so the plugin text now says tests, test runs (ID prefix TR) and record of changes; the testing guide is `references/testing.md`. No change in behaviour.
+- Safety checker covers shell builtin words.
+
 ## 1.0.1 — 2026-12-14
 
-- Directory check: the eval-run ID prefix is now EV (it was RUN, which reads as a shell command), percentages are written as "percent" (paired % signs read as a variable), and the placeholder example no longer looks like a variable name. No change in behaviour.
+- Directory check: the eval-run ID prefix is now EV (it was RUN), percentages are written as "percent" (paired % signs read as a variable), and the placeholder example no longer looks like a variable name. No change in behaviour.
 - Safety checker covers these patterns.
 
 ## 1.0.0 — 2026-12-14

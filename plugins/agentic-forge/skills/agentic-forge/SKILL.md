@@ -1,19 +1,19 @@
 ---
 name: agentic-forge
-description: Take an AI agent from idea to production, step by step, with proof at every gate. Starts with a two-minute check of whether the idea should be an agent at all, then runs five phases — prioritize, discover and design, build and prove with evals and shadow mode, go live, sustain — with click-to-answer questions, one folder of shared state per agent, acceptance criteria locked before testing, and a named approver at each gate. Use when someone wants to build, scope, evaluate, launch or maintain an AI agent, asks "should this be an agent?", "is this agent-shaped?", "forge an agent", "take this agent to production", "where is my agent", or wants evals, a golden dataset, shadow mode or a go-live sign-off for an agent.
+description: Take an AI agent from idea to production, step by step, with proof at every gate. Starts with a two-minute check of whether the idea should be an agent at all, then runs five phases — prioritize, discover and design, build and prove it with tests on real cases and shadow mode, go live, sustain — with click-to-answer questions, one folder of shared state per agent, acceptance criteria locked before testing, and a named approver at each gate. Use when someone wants to build, scope, test, launch or maintain an AI agent, asks "should this be an agent?", "is this agent-shaped?", "forge an agent", "take this agent to production", "where is my agent", or wants agent testing, a golden dataset, shadow mode or a go-live sign-off for an agent.
 ---
 
 # Agentic Forge
 
 Take one AI agent from idea to production. Adapted from the forward-deployed-engineering method Anthropic describes publicly: five phases, thirteen steps, a gate after each phase. Building a prototype takes days; most of the time to production goes to access, expert review and sign-off. This skill keeps all of that moving and visible.
 
-**The flow:** quick check → Phase 1 Prioritize → G1 → Phase 2 Discover and design → G2 (criteria locked) → Phase 3 Build and prove → G3 (evals pass) → G4 (shadow pass) → Phase 4 Go live → G5 (sign-off) → Phase 5 Sustain.
+**The flow:** quick check → Phase 1 Prioritize → G1 → Phase 2 Discover and design → G2 (criteria locked) → Phase 3 Build and prove → G3 (tests pass) → G4 (shadow pass) → Phase 4 Go live → G5 (sign-off) → Phase 5 Sustain.
 
 ## Principles
 
 1. **Agent last.** Rule out simpler fixes first: plain code, one model call, a rules engine, an existing product. Judge the process step by step; most mix fixed steps with judgment.
 2. **Criteria before code.** Acceptance criteria are written and locked at gate G2, before production testing. Changing them later needs a new approval, logged with the reason.
-3. **Evidence or it did not happen.** Every gate cites evidence: a scorecard, an eval run, a shadow result, a named approver and a date. Never skip a gate. Never mark a step done without evidence.
+3. **Evidence or it did not happen.** Every gate cites evidence: a scorecard, a test run, a shadow result, a named approver and a date. Never skip a gate. Never mark a step done without evidence.
 4. **Real cases beat invented ones.** The golden dataset comes from real work, redacted. Invented cases are fine only for the first prototype.
 5. **One folder, one truth.** Each agent has one folder of shared state. Every fact has one owning file; everything else refers to it. The Progress file is read first in every session.
 6. **Size by risk, not by audience.** Full if the agent can move money, touch personal data, act for customers or change an audited control; Lite otherwise. When unsure, recommend Full. Lite skips what the job does not need, never the gates.
@@ -49,7 +49,7 @@ Read the phase reference before each phase and follow it step by step.
 |---|---|---|---|
 | 1 Prioritize | 01 Agent-shaped? Ready to build? | `references/phase-1-prioritize.md` | G1: route decided |
 | 2 Discover and design | 02 Discover · 03 Agent architecture · 04 Platform · 05 Acceptance criteria | `references/phase-2-design.md` | G2: design approved, criteria locked |
-| 3 Build and prove | 06 Prototype · 07 Evals · 08 Improvement rounds · 09 Production setup · 10 Shadow mode | `references/phase-3-build-prove.md`, `references/evals.md` | G3: evals pass · G4: shadow pass |
+| 3 Build and prove | 06 Prototype · 07 Tests · 08 Improvement rounds · 09 Production setup · 10 Shadow mode | `references/phase-3-build-prove.md`, `references/testing.md` | G3: tests pass · G4: shadow pass |
 | 4 Go live | 11 Sign-off (with the rollout plan and runbook owners drafted first) | `references/phase-4-go-live.md` | G5: go-live sign-off |
 | 5 Sustain | 12 Rollout · 13 Maintain | `references/phase-5-sustain.md` | Rollout done, runbook live |
 
@@ -77,7 +77,7 @@ It does not grant system access, find experts' time or sign off risk; people do.
 |---|---|
 | "Every idea here could be an agent" | Run the simpler-fix test first. Plain code wins when it fits. |
 | "Let's build first and agree the target later" | Criteria are locked at G2, before production testing. |
-| "A few invented cases are enough for the evals" | Real, redacted cases; invented ones only for the first prototype. |
+| "A few invented cases are enough for the tests" | Real, redacted cases; invented ones only for the first prototype. |
 | "The score went up, ship it" | Check the held-out set and the regression list, then the gate. |
 | "The demo went well, so the gate is passed" | A gate needs its evidence and a named approver with a date. |
 | "I'll put a sample customer record in the dataset" | References and redacted examples only. |

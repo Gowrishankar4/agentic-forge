@@ -37,6 +37,7 @@ RULES = [
     ("odd link", re.compile(r"\]\([^)]*\s[^)]*\)")),
     ("Dockerfile or shell keyword in capitals", re.compile(r"\b(RUN|CMD|ENTRYPOINT|EXPORT|SET|ECHO|COPY|ADD|ENV|ARG)\b")),
     ("percent sign (reads as a %VARIABLE%)", re.compile(r"%")),
+    ("shell builtin word", re.compile(r"\b(eval\w*|exec\w*|history|sudo|chmod|chown|alias|xargs|nohup|crontab|systemctl|rm -|mkdir)\b", re.I)),
 ]
 
 TEXT_EXT = {".md", ".json", ".yml", ".yaml", ".txt"}

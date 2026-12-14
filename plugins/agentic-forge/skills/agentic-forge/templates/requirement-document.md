@@ -28,7 +28,7 @@ Started on day one; filled as discovery goes on.
 ## Guardrails
 (What the agent must never do; data it must never touch.)
 
-## Evals plan
+## Test plan
 (Where real cases come from, how they are redacted, who labels them.)
 
 ## Security

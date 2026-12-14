@@ -10,7 +10,7 @@ Start the Requirement document (`templates/requirement-document.md`) on day one 
 2. **Walk the work end to end.** Ask the experts to describe real cases from start to finish: inputs, systems touched, decisions, hand-offs, exceptions.
 3. **Record the baseline.** Volume (cases per week), cycle time and error rate as they are today, with where each number came from. Quality is measured later, on the shadow rubric. Missing numbers become open questions (Q) with an owner.
 
-The Requirement document covers: business problem, current state, baseline, proposed scope and out of scope, requirements, guardrails, evals plan, security, what each role does in this agent, timeline and open questions. People's names and assumptions live in the Brief.
+The Requirement document covers: business problem, current state, baseline, proposed scope and out of scope, requirements, guardrails, test plan, security, what each role does in this agent, timeline and open questions. People's names and assumptions live in the Brief.
 
 ## Step 03 — Design the agent architecture
 

@@ -15,9 +15,9 @@ At the start, create only **00 Progress** and **00 Brief**. Create every other f
 | 03 Architecture | `templates/architecture.md` | Step 03 | Current and target process, triggers, tools, decisions, escalation, roles |
 | 04 Platform | `templates/platform.md` | Step 04 | Connectors, runtime, hosting, what is shared |
 | 05 Acceptance criteria | `templates/acceptance-criteria.md` | Step 05 | Targets (AC), error types and weights (E), human checkpoints (HC), access rights (AR), business metrics (BM), criteria version and change log |
-| 06 Agent build | `templates/agent-build.md` | Step 06 | Agent version, model version, where instructions, tools, skills and knowledge live, change history |
+| 06 Agent build | `templates/agent-build.md` | Step 06 | Agent version, model version, where instructions, tools, skills and knowledge live, record of changes |
 | 07 Golden dataset | `templates/golden-dataset.md` | Step 07 | Cases (C), graders, improvement and held-out sets, dataset version |
-| 08 Improvement log | `templates/improvement-log.md` | Step 08 | Budget, end rule, rounds, eval runs (EV) |
+| 08 Improvement log | `templates/improvement-log.md` | Step 08 | Budget, end rule, rounds, test runs (TR) |
 | 09 Production checklist | `templates/production-checklist.md` | Step 09 | Production setup and smoke test |
 | 10 Shadow scorecard | `templates/shadow-scorecard.md` | Step 10 | Shadow sample and grading against the current process |
 | 11 Sign-off pack | `templates/signoff-pack.md` | Step 11 | The G5 summary: criteria against evidence, readiness |
@@ -38,20 +38,20 @@ At the start, create only **00 Progress** and **00 Brief**. Create every other f
 | AR | Access right | 05 Acceptance criteria |
 | BM | Business metric | 05 Acceptance criteria |
 | C | Golden case | 07 Golden dataset |
-| EV | Eval or shadow run | 08 Improvement log |
+| TR | Test or shadow run | 08 Improvement log |
 | G | Gate decision | 00 Progress |
 
 Improvement rounds are written "Round 3", never with a prefix, so they cannot be confused with requirements.
 
 ## One fact, one owner
 
-Each fact lives in the file that owns it. Other files refer to it by its ID. Two files are **summaries**: the Progress file and the Sign-off pack. They may repeat a value only next to its ID and source (for example "AC2 target 92 percent, result 94 percent in EV-14"). If a summary and the owner disagree, the owner is right and the summary is corrected.
+Each fact lives in the file that owns it. Other files refer to it by its ID. Two files are **summaries**: the Progress file and the Sign-off pack. They may repeat a value only next to its ID and source (for example "AC2 target 92 percent, result 94 percent in TR-14"). If a summary and the owner disagree, the owner is right and the summary is corrected.
 
 After any change: update the owner, then every file that refers to that ID, then the Progress file (step, next action, gate status). If a change affects a passed gate, follow `references/gates.md`.
 
 ## Progress and git
 
-Every step row in the Progress file has: status, evidence (file, EV ID, version), and the git commit or branch when the work is in a repository. When work was done but not committed, record what changed and which runs were made, and say it is not committed yet.
+Every step row in the Progress file has: status, evidence (file, TR ID, version), and the git commit or branch when the work is in a repository. When work was done but not committed, record what changed and which runs were made, and say it is not committed yet.
 
 ## Before ending a session
 

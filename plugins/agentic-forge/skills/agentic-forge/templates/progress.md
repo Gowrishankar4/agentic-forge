@@ -12,7 +12,7 @@ Read this file first, every session. Update it after every step. This file owns 
 
 ## Gates
 
-| Gate | Status | Route (G1 only) | Approver | Date | Evidence (file, EV ID, version) |
+| Gate | Status | Route (G1 only) | Approver | Date | Evidence (file, TR ID, version) |
 |---|---|---|---|---|---|
 | G1 Route confirmed | not started | | | | 01 Fit scorecard |
 | G2 Design approved, criteria locked | not started | | | | 05 Acceptance criteria |
@@ -24,7 +24,7 @@ Status values: not started · advisory (saved quick check) · in progress · pas
 
 ## Steps
 
-| Step | Status | Evidence (file, EV ID, version) | Commit or branch |
+| Step | Status | Evidence (file, TR ID, version) | Commit or branch |
 |---|---|---|---|
 | 01 Prioritize | | | |
 | 02 Discover | | | |
@@ -32,7 +32,7 @@ Status values: not started · advisory (saved quick check) · in progress · pas
 | 04 Platform | | | |
 | 05 Acceptance criteria | | | |
 | 06 Prototype | | | |
-| 07 Evals | | | |
+| 07 Tests | | | |
 | 08 Improvement rounds | | | |
 | 09 Production setup | | | |
 | 10 Shadow mode | | | |
@@ -48,4 +48,4 @@ Status values: not started · advisory (saved quick check) · in progress · pas
 
 ## Reusable parts produced
 
-(Connectors, runtime, eval set, criteria framework, runbooks — listed at the end for the next agent.)
+(Connectors, runtime, test set, criteria framework, runbooks — listed at the end for the next agent.)

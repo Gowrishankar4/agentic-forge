@@ -1,8 +1,8 @@
 {
   "name": "agentic-forge",
   "displayName": "Agentic Forge",
-  "version": "1.0.1",
-  "description": "Take an AI agent from idea to production, step by step, with proof at every gate. A two-minute check tells you whether the idea should be an agent at all; then five phases — prioritize, discover and design, build and prove with evals and shadow mode, go live, sustain — with click-to-answer questions, one folder of shared state per agent, acceptance criteria locked before testing, and a named approver at each gate.",
+  "version": "1.0.2",
+  "description": "Take an AI agent from idea to production, step by step, with proof at every gate. A two-minute check tells you whether the idea should be an agent at all; then five phases — prioritize, discover and design, build and prove it with tests on real cases and shadow mode, go live, sustain — with click-to-answer questions, one folder of shared state per agent, acceptance criteria locked before testing, and a named approver at each gate.",
   "author": {
     "name": "Gowrishankar Sivagnanam",
     "email": "gowrishankarsivagnanam@gmail.com"
@@ -16,7 +16,7 @@
   "keywords": [
     "ai-agents",
     "agent-development",
-    "evals",
+    "testing",
     "golden-dataset",
     "shadow-mode",
     "production",
