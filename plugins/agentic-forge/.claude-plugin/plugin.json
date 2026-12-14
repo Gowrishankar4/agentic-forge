@@ -1,0 +1,26 @@
+{
+  "name": "agentic-forge",
+  "displayName": "Agentic Forge",
+  "version": "1.0.0",
+  "description": "Take an AI agent from idea to production, step by step, with proof at every gate. A two-minute check tells you whether the idea should be an agent at all; then five phases — prioritize, discover and design, build and prove with evals and shadow mode, go live, sustain — with click-to-answer questions, one folder of shared state per agent, acceptance criteria locked before testing, and a named approver at each gate.",
+  "author": {
+    "name": "Gowrishankar Sivagnanam",
+    "email": "gowrishankarsivagnanam@gmail.com"
+  },
+  "homepage": "https://github.com/Gowrishankar4/agentic-forge",
+  "repository": "https://github.com/Gowrishankar4/agentic-forge",
+  "documentationUrl": "https://github.com/Gowrishankar4/agentic-forge#readme",
+  "supportUrl": "https://github.com/Gowrishankar4/agentic-forge/issues",
+  "privacyPolicyUrl": "https://github.com/Gowrishankar4/agentic-forge/blob/main/PRIVACY.md",
+  "license": "MIT",
+  "keywords": [
+    "ai-agents",
+    "agent-development",
+    "evals",
+    "golden-dataset",
+    "shadow-mode",
+    "production",
+    "forward-deployed-engineering",
+    "governance"
+  ]
+}

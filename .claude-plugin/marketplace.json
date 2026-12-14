@@ -1,0 +1,14 @@
+{
+  "name": "agentic-forge",
+  "description": "Take an AI agent from idea to production with proof at every gate.",
+  "owner": {
+    "name": "Gowrishankar Sivagnanam"
+  },
+  "plugins": [
+    {
+      "name": "agentic-forge",
+      "source": "./plugins/agentic-forge",
+      "description": "Is it agent-shaped? → design and lock criteria → evals and shadow mode → go-live sign-off → sustain. One folder of shared state per agent."
+    }
+  ]
+}

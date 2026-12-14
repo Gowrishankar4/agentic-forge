@@ -1,0 +1,8 @@
+name: check
+on: [push, pull_request]
+jobs:
+  directory-safe:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - run: python3 tools/check_directory_safe.py
